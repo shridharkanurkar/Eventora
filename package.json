@@ -1,0 +1,12 @@
+{
+  "name": "eventora",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install && npm install --prefix server && npm install --prefix client/vite-project",
+    "dev": "concurrently -k -n server,client \"npm run dev --prefix server\" \"npm run dev --prefix client/vite-project\""
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  }
+}
